@@ -1,0 +1,57 @@
+{
+  "tags": {
+    "li.menu-item-has-children..menu-item": 4,
+    "li.recommend-list-item": 10,
+    "div.header-item.item-left": 1,
+    "div.header-item.none-padding.item-center": 1,
+    "div.list-item-for-two": 12,
+    "div.products-grid-wrapper": 1
+  },
+  "products": [
+    {
+      "parentTag": "LI",
+      "parentClass": "hot-list-item",
+      "href": "https://ainak.pk/product/tom-ford-ft0237/",
+      "imgSrc": "",
+      "imgClass": "",
+      "priceText": "",
+      "html": "<li class=\"hot-list-item\"><a href=\"https://ainak.pk/product/tom-ford-ft0237/\"><span class=\"fas fa-fire fire-custom\"></span>James Bond Sunglasses</a></li>"
+    },
+    {
+      "parentTag": "LI",
+      "parentClass": "hot-list-item",
+      "href": "https://ainak.pk/product/ray-ban-wayfarer/",
+      "imgSrc": "",
+      "imgClass": "",
+      "priceText": "",
+      "html": "<li class=\"hot-list-item\"><a href=\"https://ainak.pk/product/ray-ban-wayfarer/\"><span class=\"fas fa-fire fire-custom\"></span>Ray Ban Wayfarer</a></li>"
+    },
+    {
+      "parentTag": "LI",
+      "parentClass": "hot-list-item",
+      "href": "https://ainak.pk/product/rayban-3026/",
+      "imgSrc": "",
+      "imgClass": "",
+      "priceText": "",
+      "html": "<li class=\"hot-list-item\"><a href=\"https://ainak.pk/product/rayban-3026/\"><span class=\"fas fa-fire fire-custom\"></span>Ray Ban Aviator</a></li>"
+    },
+    {
+      "parentTag": "LI",
+      "parentClass": "recommend-list-item",
+      "href": "https://ainak.pk/product/hugo-boss-t1612-transparent/",
+      "imgSrc": "https://ainak.pk/wp-content/uploads/2024/09/hugo-boss-t1612-transparent-thumbnail.webp",
+      "imgClass": "img-fluid",
+      "priceText": "Rs 7,500",
+      "html": "<li class=\"recommend-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<a href=\"https://ainak.pk/product/hugo-boss-t1612-transparent/\">\n\t\t\t\t\t\t\t\t\t\t\t\t<div class=\"earch-item-thumb\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<img class=\"img-fluid\" src=\"https:/"
+    },
+    {
+      "parentTag": "LI",
+      "parentClass": "recommend-list-item",
+      "href": "https://ainak.pk/product/hugo-boss-t1612/",
+      "imgSrc": "https://ainak.pk/wp-content/uploads/2024/09/hugo-boss-t1612-thumbnail.webp",
+      "imgClass": "img-fluid",
+      "priceText": "Rs 7,500",
+      "html": "<li class=\"recommend-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<a href=\"https://ainak.pk/product/hugo-boss-t1612/\">\n\t\t\t\t\t\t\t\t\t\t\t\t<div class=\"earch-item-thumb\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<img class=\"img-fluid\" src=\"https://ainak.pk/wp"
+    }
+  ]
+}

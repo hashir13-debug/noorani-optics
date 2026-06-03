@@ -1,0 +1,180 @@
+{
+  "body": {
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(33, 37, 41)",
+    "font": "system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto San",
+    "size": "16px",
+    "weight": "400",
+    "letterSpacing": "normal"
+  },
+  "header": {
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(33, 37, 41)",
+    "font": "Outfit, sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "letterSpacing": "normal"
+  },
+  "topBar": {
+    "bg": "rgb(186, 37, 47)",
+    "color": "rgb(255, 255, 255)",
+    "font": "Outfit, sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "letterSpacing": "normal"
+  },
+  "logoImg": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "font": "Outfit, sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "letterSpacing": "normal"
+  },
+  "navItem": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(111, 111, 111)",
+    "font": "Outfit, sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "letterSpacing": "normal"
+  },
+  "searchIcon": null,
+  "productCard": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(33, 37, 41)",
+    "font": "Outfit, sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "letterSpacing": "normal"
+  },
+  "productImg": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "font": "Outfit, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "letterSpacing": "normal"
+  },
+  "productTitle": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(98, 98, 98)",
+    "font": "Outfit, sans-serif",
+    "size": "16px",
+    "weight": "700",
+    "letterSpacing": "normal"
+  },
+  "productPrice": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(33, 37, 41)",
+    "font": "Outfit, sans-serif",
+    "size": "16px",
+    "weight": "900",
+    "letterSpacing": "normal"
+  },
+  "labelSpan": {
+    "bg": "rgb(44, 97, 69)",
+    "color": "rgb(255, 255, 255)",
+    "font": "Outfit, sans-serif",
+    "size": "14px",
+    "weight": "600",
+    "letterSpacing": "normal"
+  },
+  "sectionH2": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(33, 37, 41)",
+    "font": "Outfit, sans-serif",
+    "size": "24px",
+    "weight": "700",
+    "letterSpacing": "normal"
+  },
+  "sectionH2Strong": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(33, 37, 41)",
+    "font": "Outfit, sans-serif",
+    "size": "24px",
+    "weight": "900",
+    "letterSpacing": "normal"
+  },
+  "subHeading": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(33, 37, 41)",
+    "font": "Outfit, sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "letterSpacing": "normal"
+  },
+  "reviewsBar": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(33, 37, 41)",
+    "font": "Outfit, sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "letterSpacing": "normal"
+  },
+  "iconItem": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(33, 37, 41)",
+    "font": "Outfit, sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "letterSpacing": "normal"
+  },
+  "shopByCatHeading": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(33, 37, 41)",
+    "font": "Outfit, sans-serif",
+    "size": "24px",
+    "weight": "400",
+    "letterSpacing": "normal"
+  },
+  "catCircle": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "font": "Outfit, sans-serif",
+    "size": "18px",
+    "weight": "400",
+    "letterSpacing": "normal"
+  },
+  "catCircleImg": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "font": "Outfit, sans-serif",
+    "size": "18px",
+    "weight": "400",
+    "letterSpacing": "normal"
+  },
+  "catCircleText": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "font": "Outfit, sans-serif",
+    "size": "18px",
+    "weight": "500",
+    "letterSpacing": "normal"
+  },
+  "tryOnBtn": {
+    "bg": "rgb(186, 37, 47)",
+    "color": "rgb(255, 255, 255)",
+    "font": "Outfit, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "letterSpacing": "normal"
+  },
+  "exploreBtn": null,
+  "footerMain": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "font": "Outfit, sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "letterSpacing": "normal"
+  },
+  "footerSection": {
+    "bg": "rgb(36, 36, 36)",
+    "color": "rgb(255, 255, 255)",
+    "font": "Outfit, sans-serif",
+    "size": "15px",
+    "weight": "400",
+    "letterSpacing": "normal"
+  }
+}
