@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[48464,["/noorani-optics/_next/static/chunks/10mi2p9js_3j5.js","/noorani-optics/_next/static/chunks/0tv2sf7cmi~ow.js"],"ClientSegmentRoot"]
+3:I[47346,["/noorani-optics/_next/static/chunks/10mi2p9js_3j5.js","/noorani-optics/_next/static/chunks/0tv2sf7cmi~ow.js","/noorani-optics/_next/static/chunks/16_4alml-01v7.js"],"default"]
+4:I[43363,["/noorani-optics/_next/static/chunks/10mi2p9js_3j5.js","/noorani-optics/_next/static/chunks/0tv2sf7cmi~ow.js"],"default"]
+5:I[90842,["/noorani-optics/_next/static/chunks/10mi2p9js_3j5.js","/noorani-optics/_next/static/chunks/0tv2sf7cmi~ow.js"],"default"]
+0:{"rsc":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/noorani-optics/_next/static/chunks/16_4alml-01v7.js","async":true}]],["$","$L2",null,{"Component":"$3","slots":{"children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]},"serverProvidedParams":{"params":{},"promises":["$@6"]}}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"H0sElZuYwvYN45K2ntiXx"}
+6:"$0:rsc:props:children:1:props:serverProvidedParams:params"
